@@ -1,18 +1,18 @@
-# Fake News Detector
+# Proceed in the given order only
 
-## Setup
+## 1. Setup
 pip install -r backend/requirements.txt
 
-## Prepare data
+## 2. Prepare data
 python backend/download_satire.py
 python backend/convert_liar.py
 python backend/merge_liar.py
 
-## Train model
+## 3. Train model
 python backend/train_model.py
 
-## Run API
+## 4. Run API
 python backend/app.py
 
-## Open another terminal window and change director to frontend
+## 5. Open another terminal window and change director to frontend
 npm start
